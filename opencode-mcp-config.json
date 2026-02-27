@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "notes": {
+      "type": "local",
+      "command": ["node", "/home/naresh/Projects/mcp-notes-server/server.js"],
+      "enabled": true
+    }
+  }
+}
